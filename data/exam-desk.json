@@ -1,0 +1,241 @@
+{
+  "sets": {
+    "命题": [
+      {
+        "id": "P17",
+        "facts": {
+          "division": "grad",
+          "contentRef": "paper:grad/p17-r2",
+          "recognizedAlternatives": [
+            "P21",
+            "P33"
+          ]
+        }
+      },
+      {
+        "id": "P21",
+        "facts": {
+          "division": "grad",
+          "contentRef": "paper:grad/p21-r1",
+          "recognizedAlternatives": [
+            "P17",
+            "P33"
+          ]
+        }
+      },
+      {
+        "id": "P33",
+        "facts": {
+          "division": "grad",
+          "contentRef": "paper:grad/p33-r1",
+          "recognizedAlternatives": [
+            "P17",
+            "P21"
+          ]
+        }
+      },
+      {
+        "id": "P40",
+        "facts": {
+          "division": "undergrad",
+          "contentRef": "paper:ug/p40-r3",
+          "recognizedAlternatives": []
+        }
+      }
+    ],
+    "场次": [
+      {
+        "id": "R1",
+        "facts": {
+          "division": "grad",
+          "window": "G-AM",
+          "paper": "P17",
+          "start": "09:00",
+          "no-contactUntil": "10:45",
+          "durationMin": 70,
+          "teams": [
+            "T1"
+          ],
+          "terminals": [
+            "pc10",
+            "pc11"
+          ]
+        }
+      },
+      {
+        "id": "R2",
+        "facts": {
+          "division": "grad",
+          "window": "G-AM",
+          "paper": "P17",
+          "start": "09:05",
+          "no-contactUntil": "10:45",
+          "durationMin": 70,
+          "teams": [
+            "T2",
+            "T3"
+          ],
+          "terminals": [
+            "pc18",
+            "pc19"
+          ]
+        }
+      },
+      {
+        "id": "R3",
+        "facts": {
+          "division": "undergrad",
+          "window": "U-PM",
+          "paper": "P40",
+          "start": "13:30",
+          "no-contactUntil": "15:25",
+          "durationMin": 85,
+          "teams": [
+            "T4"
+          ],
+          "terminals": [
+            "pc6"
+          ]
+        }
+      },
+      {
+        "id": "R4",
+        "facts": {
+          "division": "grad",
+          "window": "G-PM",
+          "paper": "P21",
+          "start": "14:00",
+          "no-contactUntil": "15:50",
+          "durationMin": 70,
+          "teams": [
+            "T5"
+          ],
+          "terminals": [
+            "pc20"
+          ]
+        }
+      }
+    ],
+    "终端": [
+      {
+        "id": "S1",
+        "facts": {
+          "seat": "pc10",
+          "lease": "l17-A",
+          "team": "T1",
+          "sequence": 2,
+          "happenedAt": "09:00",
+          "reportedAt": "09:24",
+          "kind": "content-opened",
+          "paper": "P17"
+        }
+      },
+      {
+        "id": "S2",
+        "facts": {
+          "seat": "pc10",
+          "lease": "l17-A",
+          "team": "T1",
+          "sequence": 8,
+          "happenedAt": "09:18",
+          "reportedAt": "09:19",
+          "kind": "saved",
+          "artifact": "work:grad/T1/v1"
+        }
+      },
+      {
+        "id": "S3",
+        "facts": {
+          "seat": "pc10",
+          "lease": "l17-A",
+          "team": "T1",
+          "sequence": 9,
+          "happenedAt": "09:20",
+          "reportedAt": "09:58",
+          "kind": "submitted",
+          "artifact": "work:grad/T1/v2"
+        }
+      },
+      {
+        "id": "S4",
+        "facts": {
+          "seat": "pc11",
+          "lease": "l17-B",
+          "team": "T1",
+          "sequence": 1,
+          "happenedAt": "09:37",
+          "reportedAt": "09:38",
+          "kind": "seat-confirmed"
+        }
+      },
+      {
+        "id": "S5",
+        "facts": {
+          "seat": "pc11",
+          "lease": "l17-B",
+          "team": "T1",
+          "sequence": 3,
+          "happenedAt": "10:23",
+          "reportedAt": "10:24",
+          "kind": "submitted",
+          "artifact": "work:grad/T1/v3"
+        }
+      },
+      {
+        "id": "S6",
+        "facts": {
+          "seat": "pc18",
+          "lease": "l17-C",
+          "team": "T2",
+          "sequence": 1,
+          "happenedAt": "08:58",
+          "reportedAt": null,
+          "kind": "offline-grant-issued",
+          "paper": "P17"
+        }
+      }
+    ],
+    "秘书记录": [
+      {
+        "id": "O1",
+        "facts": {
+          "kind": "move-session",
+          "session": "R2",
+          "newWindow": "G-PM",
+          "newStart": "14:00",
+          "at": "08:59"
+        }
+      },
+      {
+        "id": "O2",
+        "facts": {
+          "kind": "pause-authorized",
+          "team": "T1",
+          "at": "09:28",
+          "since": "09:21"
+        }
+      },
+      {
+        "id": "O3",
+        "facts": {
+          "kind": "handoff",
+          "team": "T1",
+          "oldLease": "l17-A",
+          "newLease": "l17-B",
+          "oldLastSequence": 9,
+          "at": "09:37"
+        }
+      },
+      {
+        "id": "O4",
+        "facts": {
+          "kind": "seat-audit",
+          "seat": "pc18",
+          "lease": "l17-C",
+          "at": "10:02",
+          "result": "unopened-and-invalidated"
+        }
+      }
+    ]
+  }
+}
